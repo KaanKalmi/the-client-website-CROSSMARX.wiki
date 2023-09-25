@@ -73,5 +73,5 @@ Squad 1E
 
 ***
 
-User stories:
+## User stories:
 ...
