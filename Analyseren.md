@@ -11,13 +11,18 @@ E vogler@crossmarx.nl
 M 06 54771927
 
 HVA- FDND
+
 Squad 1E
 Sarphatistraat 370, 
+
 1018 GW Amsterdam
+
 E anna-kyra.strik@hva.nl
+
 M 06 18455933
 
 Betreft: Debriefing Handprint-Footprint
+
 Amsterdam, 25 september 2023
 
 Beste Michel Vogler,
@@ -37,14 +42,19 @@ Het budget voor dit project is nog niet vastgesteld.
 De volgende deadlines zijn overeengekomen:
 
 Feedbackmoment 1	29-09-23 : 	Presentatie van onderzoek + brainstorm ideeën
+
 Feedbackmoment 2	06-10-23 :  	Presentatie van onderzoek + brainstorm ideeën
+
 
 Oplevering 		na 12 weken?: 	Oplevering van webapplicatie (nog niet zeker?)
 
 
+
 We vertrouwen erop u hiermee voldoende te hebben geïnformeerd. Heeft u na het lezen van deze informatie nog vragen en/of opmerkingen dan kunt u uiteraard contact met ons opnemen. Bovendien willen we u bedanken voor de prettige samenwerking. 
 
+
 Met vriendelijke groet,
+
 
 Squad 1E
 
