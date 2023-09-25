@@ -71,3 +71,7 @@ Met vriendelijke groet,
 
 Squad 1E
 
+***
+
+User stories:
+...
