@@ -3,6 +3,8 @@
 > [!NOTE]
 >**_contact persoon squad E: Anna-Kyra_**
 
+***
+
 ## Debriefing:
 CrossmarX
 
@@ -20,6 +22,7 @@ M 06 54771927
 HVA- FDND
 
 Squad 1E
+
 Sarphatistraat 370, 
 
 1018 GW Amsterdam
