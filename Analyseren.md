@@ -4,11 +4,18 @@
 
 ## Debriefing:
 CrossmarX
+
 T.a.v. Michel Vogler
+
 Oudezijds Achterburgwal 141, 
+
 1012 DG Amsterdam
+
 E vogler@crossmarx.nl
+
 M 06 54771927
+
+
 
 HVA- FDND
 
@@ -21,9 +28,12 @@ E anna-kyra.strik@hva.nl
 
 M 06 18455933
 
+
 Betreft: Debriefing Handprint-Footprint
 
+
 Amsterdam, 25 september 2023
+
 
 Beste Michel Vogler,
 
