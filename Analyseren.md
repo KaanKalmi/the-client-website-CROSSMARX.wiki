@@ -75,11 +75,15 @@ Squad 1E
 
 ## User stories:
 
-User_CEO: Ik als bedrijfs eigenaar wil graag in 1 oog opslag kunnen zien hoe milieuvriendelijk mijn bedrijf is. 
+User_CEO: Als bedrijfs eigenaar wil graag in 1 oog opslag kunnen zien hoe milieuvriendelijk mijn bedrijf is. 
 
 
-User_CEO: Ik wil als bedrijfs eigenaar kunnen berekenen wat mijn Hand- en Footprint is  via de tool.
+User_CEO: Als bedrijfs eigenaar wil ik kunnen berekenen wat mijn Hand- en Footprint is  via de tool.
 
 User_Medewerker: Als medewerker bij [bedrijf] wil ik suggesties maken over hoe hun de footprint kunnen verlagen of de handprint kunnen verhogen.
 
-User_CONSUMER: Ik wil als consument graag bekijken welk bedrijf een kleinere footprint heeft en grotere handprint door middel van de tool.
+User_CONSUMER: Als consument wil ik graag bekijken welk bedrijf een kleinere footprint heeft en grotere handprint door middel van de tool.
+
+
+**Handy tip for user stories:**
+_Als [user/etc] wil ik... zodat/omdat ik ..._
