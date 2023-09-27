@@ -77,6 +77,7 @@ Squad 1E
 
 User_CEO: Ik als bedrijfs eigenaar wil graag in 1 oog opslag kunnen zien hoe milieuvriendelijk mijn bedrijf is. 
 
+
 User_CEO: Ik wil als bedrijfs eigenaar kunnen berekenen wat mijn Hand- en Footprint is  via de tool.
 
 User_Medewerker: Als medewerker bij [bedrijf] wil ik suggesties maken over hoe hun de footprint kunnen verlagen of de handprint kunnen verhogen.
