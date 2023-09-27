@@ -74,4 +74,7 @@ Squad 1E
 ***
 
 ## User stories:
-...
+
+User_CEO: Ik als bedrijfs eigenaar wil graag in 1 oog opslag kunnen zien hoe milieuvriendelijk mijn bedrijf is. Ook wil ik het kunnen berekenen via de tool.
+
+User_CONSUMER: Ik wil als consument graag bekijken welk bedrijf een kleinere footprint heeft en grotere handprint door middel van de tool.
