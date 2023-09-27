@@ -7,3 +7,6 @@
 
 ### Wireframe 2:
 ![Screenshot 2023-09-27 110157](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/85416554-f7dc-423a-8ea0-3d0adfd3d8fc)
+
+### Wireframe 3:
+![Screenshot 2023-09-27 114357](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/b4a56de8-e2c3-4869-860f-2235e2116292)
