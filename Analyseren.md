@@ -71,6 +71,9 @@ Met vriendelijke groet,
 
 Squad 1E
 
+
+> [!NOTE]
+>**_Debriefing goedgekeurd door Michel Vogler op 27/9/2023_**
 ***
 
 ## User stories:
