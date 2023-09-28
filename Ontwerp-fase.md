@@ -1,9 +1,11 @@
 ### Schetsen op papier:
-![LoFi](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/14e4eab4-0d0b-4338-b143-663ddf659d57)
-![Lofi_2](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/d2929267-cf8c-42cf-b344-22012dd2f6e7)
+![Lofi_2](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/9f716567-9c30-4ddb-a5b3-ea89a5f71b15)
+![LoFi](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/661960c2-cd9e-4645-894e-2b21b5895188)
+
 
 ### Breakdown schets:
-![Breakdown](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/927502e8-d194-4e01-8a77-1af386f7bb32)
+![Breakdown](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/c25b8fe2-d02c-4f77-91a1-a68d335b15b8)
+
 
 ### Wireframe 1:
 ![Screenshot 2023-09-27 091851](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/c73f58af-55fa-4f5d-bb12-40826267350e)
