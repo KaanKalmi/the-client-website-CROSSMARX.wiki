@@ -16,6 +16,9 @@
 ### Wireframe 3:
 ![Screenshot 2023-09-27 114357](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/b4a56de8-e2c3-4869-860f-2235e2116292)
 
-### wireframe 4:
+### wireframe 4 overview:
 ![Screenshot 2023-09-29 095637](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/0ebcac43-796f-41ed-a63d-4d7e74e891ea)
+
+### wireframe 5 (foot/handprint calculator page:
+![Screenshot 2023-09-29 100614](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/e3642b31-6099-4212-a1a9-8d3315c11203)
 
