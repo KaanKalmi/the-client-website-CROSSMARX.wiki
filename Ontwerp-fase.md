@@ -6,6 +6,8 @@
 ### Breakdown schets:
 ![Breakdown](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/c25b8fe2-d02c-4f77-91a1-a68d335b15b8)
 
+### Breakdownschets na feedback:
+![IMG_4491](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/20cdce07-bf6c-4251-b27b-fcd3b1477be8)
 
 ### Wireframe 1:
 ![Screenshot 2023-09-27 091851](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/c73f58af-55fa-4f5d-bb12-40826267350e)
