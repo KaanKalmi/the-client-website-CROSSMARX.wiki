@@ -24,6 +24,7 @@
 ### wireframe 5 (foot/handprint calculator page):
 ![Screenshot 2023-09-29 100614](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/e3642b31-6099-4212-a1a9-8d3315c11203)
 
-### Figma (unfinished) Calculator page:
-![Screenshot 2023-09-29 123418](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/c437cb20-360d-4fe6-b00b-da48fd16233c)
+### Figma Calculator page 1:
+![Screenshot 2023-10-02 084617](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/70983ce7-a5c0-4018-bb4d-2e80ecf97eee)
+
 
