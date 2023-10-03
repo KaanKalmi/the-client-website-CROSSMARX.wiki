@@ -30,6 +30,9 @@
 ### Figma Calculator page 2:
 ![Screenshot 2023-10-02 090057](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/9e4189e4-9758-444d-8a2c-acadb3eb3f66)
 
-### Figma design update:
-![Screenshot 2023-10-03 125836](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/892aa42d-187f-4410-acf9-17ca7e3a983a)
+### Figma overview page:
+![Screenshot 2023-10-03 165419](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/09d1c3fe-1b2c-4848-8841-24a9741a2d58)
+
+### Figma designs:
+![Screenshot 2023-10-03 165411](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/a5a116d1-00f9-4a60-a9f8-ebcae0869162)
 
