@@ -94,9 +94,8 @@ _Als [user/etc] wil ik... zodat/omdat ik ..._
 
 ## Conventies:
 * Indent using 1 tab at a time 
-* Do not use caps 
-* Always use valid HTML 
-* Always use Semantic HTML tags 
+* Do not use capital letters in tag
+* Always use valid/semantic HTML 
 * Provide fallbacks for multimedia. 
  
 ```html
