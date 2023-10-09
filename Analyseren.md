@@ -97,7 +97,7 @@ _Als [user/etc] wil ik... zodat/omdat ik ..._
 * Do not use capital letters in tag
 * Always use valid/semantic HTML 
 * Provide fallbacks for multimedia. 
-* Use a new line for every block-level element.
+* Use a new line for every block-level element in HTML.
 * For inline-level elements put them on the same line as the content/elements
  
 ```html
