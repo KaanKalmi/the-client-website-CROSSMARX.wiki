@@ -93,7 +93,7 @@ _Als [user/etc] wil ik... zodat/omdat ik ..._
 
 
 ## Conventies:
-* Indent using 1 tab at a time (https://google.github.io/styleguide/htmlcssguide.html#Indentation)
+* Indent using 1 tab at a time 
 * Do not use caps (https://google.github.io/styleguide/htmlcssguide.html#Capitalization)
 * Always use valid HTML (https://google.github.io/styleguide/htmlcssguide.html#HTML_Validity)
 * Always use Semantic HTML tags (https://google.github.io/styleguide/htmlcssguide.html#Semantics)
