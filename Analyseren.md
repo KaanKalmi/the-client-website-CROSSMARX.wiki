@@ -90,3 +90,11 @@ User_CONSUMER: Als consument wil ik graag bekijken welk bedrijf een kleinere foo
 
 **Handy tip for user stories:**
 _Als [user/etc] wil ik... zodat/omdat ik ..._
+
+
+### Conventies:
+* Indent using 1 tab at a time (https://google.github.io/styleguide/htmlcssguide.html#Indentation)
+* Do not use caps (https://google.github.io/styleguide/htmlcssguide.html#Capitalization)
+* Always use valid HTML (https://google.github.io/styleguide/htmlcssguide.html#HTML_Validity)
+* Always use Semantic HTML tags (https://google.github.io/styleguide/htmlcssguide.html#Semantics)
+* Provide fallbacks for multimedia.  (https://google.github.io/styleguide/htmlcssguide.html#Multimedia_Fallback)
