@@ -92,7 +92,7 @@ User_CONSUMER: Als consument wil ik graag bekijken welk bedrijf een kleinere foo
 _Als [user/etc] wil ik... zodat/omdat ik ..._
 
 
-### Conventies:
+## Conventies:
 * Indent using 1 tab at a time (https://google.github.io/styleguide/htmlcssguide.html#Indentation)
 * Do not use caps (https://google.github.io/styleguide/htmlcssguide.html#Capitalization)
 * Always use valid HTML (https://google.github.io/styleguide/htmlcssguide.html#HTML_Validity)
