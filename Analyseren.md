@@ -99,7 +99,7 @@ _Als [user/etc] wil ik... zodat/omdat ik ..._
 * Always use Semantic HTML tags 
 * Provide fallbacks for multimedia. 
  
-   ```html
+```html
      <nav>
         <img src="assets/handprint-logo-color-3.svg" alt="handprint" class="company">
         <ul>
@@ -107,4 +107,5 @@ _Als [user/etc] wil ik... zodat/omdat ik ..._
             <li> <a href="footprint.html"> Footprint</a></li>
             <li> <a href="handprint.html"> Handprint</a></li>
         </ul>
-    </nav>```
+    </nav>
+```
