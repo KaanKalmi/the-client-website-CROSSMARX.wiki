@@ -99,11 +99,11 @@ _Als [user/etc] wil ik... zodat/omdat ik ..._
 * Always use Semantic HTML tags 
 * Provide fallbacks for multimedia. 
  
-   `<nav>`
-        `<img src="assets/handprint-logo-color-3.svg" alt="handprint" class="company">`
-        `<ul>`
-            `<li> <a href="index.html"> Overview</a></li>`
-            `<li> <a href="footprint.html"> Footprint</a></li>`
-            `<li> <a href="handprint.html"> Handprint</a></li>`
-        `</ul>`
-    `</nav>`
+   ```<nav>
+        <img src="assets/handprint-logo-color-3.svg" alt="handprint" class="company">
+        <ul>
+            <li> <a href="index.html"> Overview</a></li>
+            <li> <a href="footprint.html"> Footprint</a></li>
+            <li> <a href="handprint.html"> Handprint</a></li>
+        </ul>
+    </nav>```
