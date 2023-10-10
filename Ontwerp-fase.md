@@ -36,3 +36,7 @@
 ### Figma designs:
 ![Screenshot 2023-10-03 165411](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/a5a116d1-00f9-4a60-a9f8-ebcae0869162)
 
+### Nieuwste figma designs:
+**Overview page Medium + Large screens**
+![image](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/8300078e-3cb3-4c5f-a70d-21285a3f04e7)
+
