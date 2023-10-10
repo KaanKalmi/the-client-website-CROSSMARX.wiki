@@ -9,3 +9,7 @@
 
 ### HTML validator 06/10:
 ![Screenshot 2023-10-06 100700](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/0801989e-6733-4521-a5e3-f98edba6af6b)
+
+### Nieuwe layout:
+![image](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/49ddc059-ed08-40a3-905a-3adf5acf5e3a)
+(de footer is onder de site je moet scrollen)
