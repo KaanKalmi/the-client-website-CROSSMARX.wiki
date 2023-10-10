@@ -40,3 +40,6 @@
 **Overview page Medium + Large screens**
 ![image](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/8300078e-3cb3-4c5f-a70d-21285a3f04e7)
 
+**Calculator page Medium + Large screens**
+![image](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/40c8262c-bb7c-4a42-8ba9-599c6c4b1e5c)
+
