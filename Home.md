@@ -1,7 +1,7 @@
 ### Bronnen en backlog:
-[Bronnen](https://github.com/KaanKalmi/the-client-website-CROSSMARX/wiki/Bronnen)
+[🗂Bronnen](https://github.com/KaanKalmi/the-client-website-CROSSMARX/wiki/Bronnen)
 
-[Backlog](https://github.com/KaanKalmi/the-client-website-CROSSMARX/wiki/Backlog-&-Stakeholders)
+[🗂Backlog](https://github.com/KaanKalmi/the-client-website-CROSSMARX/wiki/Backlog-&-Stakeholders)
 
 ### Development Life Cycle:
 [📊Analyseren](https://github.com/KaanKalmi/the-client-website-CROSSMARX/wiki/Analyseren)
@@ -13,4 +13,4 @@
 [⚙️Integreren](https://github.com/KaanKalmi/the-client-website-CROSSMARX/wiki/Test-fase)
 
 ### Sprint reviews:
-[Sprint review 1](https://github.com/KaanKalmi/the-client-website-CROSSMARX/wiki/Sprint-review)
+[✔️Sprint review 1](https://github.com/KaanKalmi/the-client-website-CROSSMARX/wiki/Sprint-review)
