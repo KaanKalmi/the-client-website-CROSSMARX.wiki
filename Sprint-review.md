@@ -1,9 +1,17 @@
 ### Presentatie site:
-_50% uitgezoomd_
+_50% uitgezoomd overview page_
 ![image](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/f8bfb3aa-573a-4eeb-a861-3c6e9457a6e9)
+
+_50% uitgezoomd Handprint calculator page_
+![image](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/acf0d843-45a4-4e6d-9e65-2e78848e5a92)
+
+_50% uitgezoomd Footprint calculator page_
+![image](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/297c4091-2751-4c9e-b335-c5d06fc68489)
+
+
 Dit is wat ik tot nu toe heb kunnen maken, ik ben nu nog bezig om meer context erin te voegen en een betere status indicator, 
 
-Ik heb het proberen te maken zoals op Handprint.tech (dezelfde stijl, footer is hetzelfde alleen met mijn twist eraan toegevoegd). 
+Ik heb het proberen te maken alsof het echt een onderdeel was van Handprint.tech . 
 
 **Het werkt op Medium, Large en extra large schermen.** 
 
