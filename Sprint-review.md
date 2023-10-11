@@ -17,13 +17,12 @@ Ik heb het proberen te maken alsof het echt een onderdeel was van Handprint.tech
 
 Mobile design vond ik te moeilijk om te designen dus ben ik er later mee begonnen (het design is bijna af)
 
-### Wat ging goed/slecht:
+### Wat ging goed / kon beter:
 Wat mij het meeste tijd kostte was het maken van de layout, want de main section was steeds bugged.
 Hierdoor ben ik de hele site maar opnieuw gaan coderen en ik ben wel blij met het eindresultaat. 
 
-
 Wat wel goed ging is het maken van de design voor M en L screens, en ook het maken van de footer nav en header ging behoorlijk soepel.
-
+De CSS is voor mij nog een beetje lastig om echt goed te schrijven in 1 keer, maar het is me voor dit project best goed gelukt.
 
 ### Hoe gebruik je dit?
 Een bedrijfseigenaar wilt naar de status kijken van zijn handprint en footprint en gaat hiervoor naar de overview pagina, 
