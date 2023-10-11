@@ -7,9 +7,7 @@
 ### Layout af:
 ![Screenshot 2023-10-06 100833](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/7529e34e-cecc-48ca-93cb-2304bb42368b)
 
-### HTML validator 06/10:
-![Screenshot 2023-10-06 100700](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/0801989e-6733-4521-a5e3-f98edba6af6b)
-
-### Nieuwe layout:
-![image](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/49ddc059-ed08-40a3-905a-3adf5acf5e3a)
-(de footer is onder de site je moet scrollen)
+### Nieuwe layout van de hele site _50% uitgezoomd_:
+![Screenshot 2023-10-11 100106](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/2069e07f-f634-48ef-864d-c3d5cff144f8)
+![Screenshot 2023-10-11 101539](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/d6ed1df1-160c-4847-8674-8102a659e6f0)
+![Screenshot 2023-10-11 101619](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/6145e176-29b7-4454-93b3-7b98a6d59f3e)
