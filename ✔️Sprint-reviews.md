@@ -31,3 +31,4 @@ om het te gaan berekenen kan hij/zij gaan naar de individuele pages van footprin
 hier kan je het berekenen en zie je de moment opnames.
 
 ### Feedback:
+![IMG_5817](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/0189a623-e54f-4d05-80d4-ceef6973a7ca)
