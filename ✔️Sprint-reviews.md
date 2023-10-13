@@ -1,12 +1,13 @@
 ### Presentatie site:
-_50% uitgezoomd overview page_
-!![image](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/83385eb4-4396-4629-acb5-d8f1c856369b)
+Overview:
+![image](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/8a624bdb-fee7-48c9-a3df-65b48d043ce1)
 
-_50% uitgezoomd Handprint calculator page_
-![image](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/03165e48-12c3-4303-ab16-398ee1ec1e44)
+Handprint page:
+![image](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/f8c84e08-5c7e-49fc-b3ad-b3bcb9b4419e)
 
-_50% uitgezoomd Footprint calculator page_
-![image](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/1b56e6f9-b83c-461d-834a-ad98cb18e7d3)
+Footprint page:
+![image](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/0610620d-2d47-40f1-9e09-9fe91e7fdebc)
+
 
 Dit is wat ik tot nu toe heb kunnen maken, ik ben nu nog bezig om meer context erin te voegen en een betere status indicator, 
 
