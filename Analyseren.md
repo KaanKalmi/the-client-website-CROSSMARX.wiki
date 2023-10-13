@@ -110,3 +110,9 @@ _Als [user/etc] wil ik... zodat/omdat ik ..._
         </ul>
     </nav>
 ```
+
+
+-Leervragen beantwoorden
+-Waarom is dit goed bewijslast
+-waarom is dit niet goed genoeg als bewijslast
+-wat is het bewijslast
