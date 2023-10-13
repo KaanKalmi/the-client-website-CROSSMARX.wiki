@@ -1,13 +1,14 @@
 ### Presentatie site:
 Overview:
 ![image](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/8a624bdb-fee7-48c9-a3df-65b48d043ce1)
+Je kan hier zien dat ik een status indicator heb gemaakt, want dat was 1 van de eisen dat er gevraagd werd aan ons.
 
 Handprint page:
 ![image](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/f8c84e08-5c7e-49fc-b3ad-b3bcb9b4419e)
-
+Hier zie je dat ik een momentopname kaartje heb gemaakt, waar je ook de klant kan vergelijken met andere bedrijven in dezelfde sector, want dit was ook gevraagd aan ons. Ook zie je dat je het kan berekenen en weer een status.
 Footprint page:
 ![image](https://github.com/KaanKalmi/the-client-website-CROSSMARX/assets/144000125/0610620d-2d47-40f1-9e09-9fe91e7fdebc)
-
+Hier zie je dat ik een momentopname kaartje heb gemaakt, waar je ook de klant kan vergelijken met andere bedrijven in dezelfde sector, want dit was ook gevraagd aan ons. Ook zie je dat je het kan berekenen en weer een status.
 
 Dit is wat ik tot nu toe heb kunnen maken, ik ben nu nog bezig om meer context erin te voegen en een betere status indicator, 
 
