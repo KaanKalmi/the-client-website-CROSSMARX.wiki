@@ -93,12 +93,12 @@ _Als [user/etc] wil ik... zodat/omdat ik ..._
 
 
 ## Conventies:
-* Indent using 1 tab at a time 
-* Do not use capital letters in tag
-* Always use valid/semantic HTML 
-* Provide fallbacks for multimedia. 
-* Use a new line for every block-level element in HTML.
-* For inline-level elements put them on the same line as the content/elements
+* Indent using 1 tab at a time (elke element sprint in per tab en niet per spatie)
+* Do not use capital letters in tag (zie class=company)
+* Always use valid/semantic HTML  (zie nav)
+* Provide fallbacks for multimedia. (zie alt tekst in img)
+* Use a new line for every block-level element in HTML. (elke block level element start op een nieuwe lijn zoals je ziet)
+* For inline-level elements put them on the same line as the content/elements (de a href zit in de li element)
  
 ```html
      <nav>
